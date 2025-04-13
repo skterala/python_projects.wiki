@@ -32,4 +32,66 @@
 
 ### **8. view a specific commit:**: Shows the commit history with details like commit ID, date, author. 
 
-* git show <commit-hash>
+* git show <'commit-hash'>
+
+### **9. Create and switch branches:**: To create and switch to a new branch. 
+
+* git branch new_branch_name # To create the new branch
+* git checkout new_branch_name # To switch to new branch
+* git checkout -b new_branch_name # To create and checkout to new branch
+
+### **10. List Branches:**: List all the branches in your repository
+
+* git branch # Display all the local branches in the repository.
+* git branch -a # To include remote branches in the list.
+
+### **11. Merge Branches:**: Merge branch to another
+
+* git checkout main # Switches to main branch
+* git merge new_branch # Merge new branch into the main
+
+### **12. Delete Branches:**: Delete the specific branch after merging, if necessary. 
+
+* git branch -d branch_name
+
+### **13. Push changes to remote:**: Push changes from your main branch to the remote repository origin. 
+
+* git push origin main
+
+### **14. Pull changes from remote:**: Fetches and merges changes from the main branch origin into your local branch. 
+
+* git pull origin main
+
+### **15. Fetch remote changes:**: Fetches remote changes without merging them. Download changes from the remote repository but doesn't automatically merge them.
+
+* git fetch origin 
+
+### **16. Create a Tag:**: Create a tag for a specific commit.
+
+* git tag v1.0 #Tags the current commit with the name v1.0
+
+### **17. List Tags:**: Shows all the tags in the repository.
+
+* git tag  
+
+### **18. Checkout a Tag:**: Checkout a specific tag.
+
+* git checkout v1.0 # Checks out the v1.0 tag.
+
+### **19. Undo changes:**: Undo changes before committing them.
+
+* git checkout --file.txt # Discards changes in file.txt and restores it to the last committed state.
+
+### **20. Revert a commit:**: Revert a specific.
+
+* git revert <'commit-hash'> # Creates a new commit that undoes the changes of the specific commit.
+
+### **21. Reset changes:**: Reset your repository to a specific commit, optionally removing the changes from working directory.
+
+* git reset --hard <'commit-hash'> # --hard: Resets the working directory and index to the specific commit.
+                                   # --soft: Only moves the HEAD pointer without changing the working directory.
+
+### **22. Stash changes:**: Temporarily save changes that you are not ready to commit.
+
+* git stash # Stashes changes that are not yet committed so you can work on other tasks.
+* git stash apply # To apply the latest stashed changes.
