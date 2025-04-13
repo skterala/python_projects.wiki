@@ -95,3 +95,38 @@
 
 * git stash # Stashes changes that are not yet committed so you can work on other tasks.
 * git stash apply # To apply the latest stashed changes.
+
+### **23. Add a remote:**: Add a remote repository with the name origin.
+
+* git remote add origin  https://github.com/username/repository.git
+
+### **24. View remote repositories:**: List all the remote repositories associated with your repository.
+
+* git remote -v
+
+### **25. Remove remote repositories:**: Removes the origin remote from the repository.
+
+* git remote remove origin
+
+### **26. Show remote details:**: Displays information like fetch/push URLs and tracking branches for the remote repositories. 
+
+* git remote show origin
+
+### **27. Rebase Branches:**: Rebase one branch onto another.
+
+* git checkout feature
+* git rebase main # Reapplies the commits from feature branch on top of the main branch. 
+
+### **28. Diff changes:**: Display the difference between working directory and the index (staged files).
+
+* git diff 
+* git diff commit1 commit2 # To view the difference between commit1 and commit2.
+
+### **29. Blame:**: Display who modified each line of a file and when
+
+* git blame file1.txt
+
+### **30. Reflog:**: View the history of the HEAD and branch tips.
+
+* git reflog
+ 
